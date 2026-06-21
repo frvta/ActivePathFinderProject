@@ -173,7 +173,7 @@ class MapFragment : Fragment(), OnMapReadyCallback {
     private fun fetchAndDrawRouteFromGoogle(name: String, sLat: Double, sLng: Double, eLat: Double, eLng: Double, waypoint: String) {
         googleMap?.clear()
 
-        val apiKey = "AIzaSyBZVBevkPdbL-YUXZ2iPQkelgEKjfQE0JY"
+        val apiKey = "..."
 
 
         // Budowa zapytania HTTP GET do serwerów Google

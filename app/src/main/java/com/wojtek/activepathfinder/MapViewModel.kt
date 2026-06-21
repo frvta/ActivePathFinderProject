@@ -39,7 +39,7 @@ class MapViewModel : ViewModel() {
     // Inicjalizacja Gemini AI
     private val generativeModel = GenerativeModel(
         modelName = "gemini-2.5-flash",
-        apiKey = "AIzaSyAImbLxsoutYhF_O0k_6KWUqSdjTNStILU"
+        apiKey = "..."
     )
 
     // Pobieranie listy tras dopasowanych do lokalizacji
